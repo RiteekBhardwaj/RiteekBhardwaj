@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ritek Kumar</h1>
-<h3 align="center">Frontend Developer • Java Full Stack Enthusiast • India 🇮🇳</h3>
+<h3 align="center">Backend Developer</h3>
+<h3 align="center">Java Full Stack Enthusiast</h3>
 
 <p align="center">
   I build modern, scalable, and production-ready web applications<br/>
